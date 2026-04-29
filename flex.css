@@ -1,0 +1,23 @@
+.flex-container {
+    display: flex;
+    gap: 1rem;
+    background-color: azure;
+    height: 100vh;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    align-content: flex-start;
+}
+
+.flex-item-height {
+    background-color: darkgray;
+    padding: 2rem;
+    font-size: 2rem;
+}
+
+.flex-item {
+    background-color: darkgray;
+    padding: 1rem;
+    font-size: 2rem;
+}

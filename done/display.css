@@ -1,0 +1,61 @@
+body {
+    background-color: #eee;
+    padding: 30px;
+}
+
+.block {
+    background-color: #8fb6c1;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.inline-wrap {
+    margin-bottom: 20px;
+}
+
+/* 사이즈 조정 안됨 */
+.inline {
+    display: inline;   
+    background-color: #8fdc8f;
+    padding: 15px;
+}
+
+.inline-block-wrap {
+    margin-bottom: 20px;
+}
+
+.inline-block {
+    display: inline-block;
+    background-color: #e57373;
+    padding: 15px;
+    width: 200px;
+    height: 60px;
+}
+
+.flex-container {
+    display: flex;
+    background-color: #e8e2c5;
+    gap: 20px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.flex-item {
+    background-color: orange;
+    padding: 20px;
+    flex: 1;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    background-color: #d9d8e8;
+    padding: 20px;
+}
+
+.grid-item {
+    background-color: #7e6cc4;
+    color: black;
+    padding: 30px;
+}
